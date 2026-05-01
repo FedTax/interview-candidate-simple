@@ -1,0 +1,82 @@
+{
+  "jurisdictions": {
+    "NY": {
+      "state_rate": 0.04,
+      "localities": {
+        "10001": {
+          "name": "New York City",
+          "county": "New York",
+          "city": "New York",
+          "county_rate": 0.045,
+          "city_rate": 0.0,
+          "district_rate": 0.00375,
+          "district_name": "MCTD"
+        },
+        "10701": {
+          "name": "Yonkers",
+          "county": "Westchester",
+          "city": "Yonkers",
+          "county_rate": 0.04,
+          "city_rate": 0.015,
+          "district_rate": 0.00375,
+          "district_name": "MCTD"
+        },
+        "12201": {
+          "name": "Albany",
+          "county": "Albany",
+          "city": "Albany",
+          "county_rate": 0.04,
+          "city_rate": 0.0,
+          "district_rate": 0.0,
+          "district_name": null
+        }
+      }
+    },
+    "CA": {
+      "state_rate": 0.0725,
+      "localities": {
+        "90001": {
+          "name": "Los Angeles",
+          "county": "Los Angeles",
+          "city": "Los Angeles",
+          "county_rate": 0.0025,
+          "city_rate": 0.0,
+          "district_rate": 0.025,
+          "district_name": "LA Metro"
+        },
+        "94102": {
+          "name": "San Francisco",
+          "county": "San Francisco",
+          "city": "San Francisco",
+          "county_rate": 0.0,
+          "city_rate": 0.0,
+          "district_rate": 0.01375,
+          "district_name": "BART/Transportation"
+        }
+      }
+    },
+    "TX": {
+      "state_rate": 0.0625,
+      "localities": {
+        "77001": {
+          "name": "Houston",
+          "county": "Harris",
+          "city": "Houston",
+          "county_rate": 0.0,
+          "city_rate": 0.01,
+          "district_rate": 0.01,
+          "district_name": "MTA"
+        },
+        "75201": {
+          "name": "Dallas",
+          "county": "Dallas",
+          "city": "Dallas",
+          "county_rate": 0.0,
+          "city_rate": 0.01,
+          "district_rate": 0.01,
+          "district_name": "DART"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "categories": {
+    "clothing": {
+      "description": "Everyday clothing and footwear",
+      "rules": {
+        "NY": {
+          "taxable": "conditional",
+          "condition": "exempt if item price < 110.00; taxable if item price >= 110.00",
+          "threshold": 110.00,
+          "notes": "The threshold applies per item, evaluated against the unit price."
+        },
+        "CA": { "taxable": true },
+        "TX": { "taxable": true }
+      }
+    },
+    "electronics": {
+      "description": "Consumer electronics, computers, accessories",
+      "rules": {
+        "NY": { "taxable": true },
+        "CA": { "taxable": true },
+        "TX": { "taxable": true }
+      }
+    },
+    "groceries": {
+      "description": "Unprepared food items for home consumption",
+      "rules": {
+        "NY": { "taxable": false },
+        "CA": { "taxable": false },
+        "TX": { "taxable": false }
+      }
+    },
+    "prepared_food": {
+      "description": "Ready-to-eat meals, hot food, restaurant food",
+      "rules": {
+        "NY": { "taxable": true },
+        "CA": { "taxable": true },
+        "TX": { "taxable": true }
+      }
+    }
+  },
+  "shipping_rules": {
+    "NY": {
+      "taxable": true,
+      "notes": "Shipping is taxable when shipped with taxable items. If all items in the order are exempt, shipping is also exempt."
+    },
+    "CA": {
+      "taxable": "conditional",
+      "condition": "Shipping is taxable only if any item in the order is taxable. If all items are exempt, shipping is exempt.",
+      "notes": "All-or-nothing — there is no proportional calculation in this simplified version."
+    },
+    "TX": {
+      "taxable": true,
+      "notes": "Shipping is taxable when shipped with taxable items. If all items in the order are exempt, shipping is also exempt."
+    }
+  },
+  "exemption_certificates": {
+    "description": "Valid exemption certificates remove tax liability",
+    "rules": {
+      "resale": {
+        "description": "Buyer is purchasing for resale, not end use",
+        "effect": "All sales tax removed (state + local) on all items. Shipping is also exempt.",
+        "applies_to": ["NY", "CA", "TX"]
+      }
+    }
+  },
+  "rounding_rules": {
+    "method": "per_jurisdiction_per_line_item",
+    "description": "For each line item, calculate tax separately for each jurisdiction (rate * line value), round to nearest cent (0.005 rounds up), then sum the per-jurisdiction taxes for the item total."
+  }
+}
